@@ -1,0 +1,36 @@
+/**
+ * ===================
+ * Loader Styles
+ * ===================
+ */
+
+.loader {
+  display: none;
+  width: 50px;
+  height: 50px;
+  margin: 30px auto;
+}
+
+.loader-visible {
+  display: inline-block;
+}
+
+.loader.loader-visible::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 4px solid #4a90e2;
+  border-color: #4a90e2 transparent #4a90e2 transparent;
+  animation: loader-animation 1.2s linear infinite;
+}
+
+@keyframes loader-animation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
